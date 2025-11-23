@@ -1,0 +1,36 @@
+{
+  "name": "dragon-tower-admin-withdrawal-processor",
+  "version": "1.0.0",
+  "description": "Automated withdrawal processor for Dragon Tower game",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "dev": "ts-node --watch src/index.ts",
+    "build": "tsc",
+    "prod": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "blockchain",
+    "withdrawal",
+    "automation",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.13.4",
+    "dotenv": "^16.4.5",
+    "winston": "^3.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "typescript": "^5.6.3",
+    "ts-node": "^10.9.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
